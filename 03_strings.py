@@ -11,3 +11,15 @@ print(dtc.lower())
 
 gaadi = "Thar"
 speed =80
+
+print(f"{gaadi} ki speed {speed} hai")
+
+code = "U0100"
+
+print(code[0])
+
+print(code[1:5])
+
+print(f"DTC {code} me {len(code)} characters hai")
+
+print("5" + "5")
